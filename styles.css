@@ -1,0 +1,31 @@
+/*  IDs identifier */ 
+
+#green {
+    background-color: green;
+    font-weight: bold;
+}
+
+
+#blue {
+    background-color: blue;
+    font-weight: bold;
+}
+
+#red {
+    background-color: red;
+    font-weight: bold;
+}
+
+#pink {
+    background-color: pink;
+    font-weight: bold;
+}
+
+/* Tag name as the Identifier */
+
+button {
+    border-radius: 5px;
+    width: 100px;                  /* makes the area inside the box wider */
+    height: 40px;
+    margin: 5px;                  /* spaces them out on the page*/
+}
